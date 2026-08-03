@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YumFood - Bán Đồ Ăn Ngon</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome dùng lấy icon giỏ hàng, kính lúp -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. HEADER / NAVIGATION -->
+    <header class="navbar">
+        <div class="logo">Yum<span>Food</span></div>
+        <nav>
+            <a href="index.html" class="active">Trang chủ</a>
+            <a href="#menu">Thực đơn</a>
+            <a href="#">Liên hệ</a>
+        </nav>
+        <div class="cart-icon">
+            <a href="cart.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="badge">0</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- 2. BANNER GIỚI THIỆU -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Thức Ăn Tươi Ngon<span>Giao Tận Nơi</span></h1>
+            <p>Đặt đồ ăn nhanh chóng, tiện lợi với hàng ngàn món ăn hấp dẫn mỗi ngày!</p>
+            <a href="#menu" class="btn">Khám phá ngay</a>
+        </div>
+    </section>
+
+    <!-- 3. DANH SÁCH MÓN ĂN (MENU) -->
+    <section class="menu-container" id="menu">
+        <h2 class="section-title">Thực Đơn Nổi Bật</h2>
+        
+        <div class="food-grid">
+            <!-- Món 1 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Burger">
+                <div class="food-info">
+                    <h3>Burger Bò Phô Mai</h3>
+                    <p class="price">49.000đ</p>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <!-- Món 2 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500" alt="Pizza">
+                <div class="food-info">
+                    <h3>Pizza Hải Sản</h3>
+                    <p class="price">129.000đ</p>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <!-- Món 3 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?w=500" alt="Gà rán">
+                <div class="food-info">
+                    <h3>Gà Rán Giòn Rụm</h3>
+                    <p class="price">35.000đ</p>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+
+            <!-- Món 4 -->
+            <div class="food-card">
+                <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500" alt="Trà sữa">
+                <div class="food-info">
+                    <h3>Trà Sữa Trân Châu</h3>
+                    <p class="price">29.000đ</p>
+                    <button class="btn-add">Thêm vào giỏ</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+</body>
+</html>
